@@ -1,0 +1,7 @@
+{
+  "name": "INDIGOST Group - EV & Solar Solutions",
+  "description": "A comprehensive web application for INDIGOST Group, providing cutting-edge EV charging and Solar energy solutions in Pakistan. Features multiple pages including products, projects, and a media hub with a modern glassmorphism aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
